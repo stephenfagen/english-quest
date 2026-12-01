@@ -1,43 +1,43 @@
-﻿ID,Theme,Difficulty,Type,Question,Answer,AcceptableAnswers,Hint
-1,Articles and Prepositions,1,Fix the Mistake,Correct the error: She is doctor.,a,,Try to focus on the grammar or vocabulary clue.
-2,Articles and Prepositions,1,Fill in the Blank,We arrived ___ the airport early.,at,,Try to focus on the grammar or vocabulary clue.
-3,Articles and Prepositions,2,Complete the Sentence,He has been ___ university for two years.,at,,Try to focus on the grammar or vocabulary clue.
-4,Articles and Prepositions,2,Fix the Mistake,Correct the error: I went to home after school.,home,,Try to focus on the grammar or vocabulary clue.
-5,Articles and Prepositions,3,Make a Sentence,(last night / film / an interesting / We watched),We watched an interesting film last night.,,Try to focus on the grammar or vocabulary clue.
-6,Articles and Prepositions,3,Fill in the Blank,I'm interested ___ learning languages.,in,,Try to focus on the grammar or vocabulary clue.
-7,Articles and Prepositions,4,Fix the Mistake,Correct the error: She works in hospital.,a,,Try to focus on the grammar or vocabulary clue.
-8,Articles and Prepositions,4,Complete the Sentence,The book was written ___ a famous author.,by,,Try to focus on the grammar or vocabulary clue.
-9,Articles and Prepositions,5,Fill in the Blank,Complete the sentence: The café is famous ___ its homemade bread.,for,,Try to focus on the grammar or vocabulary clue.
-10,Articles and Prepositions,5,Open Speaking,Describe a place you visited using at least two prepositions.,Student-generated response,,Try to focus on the grammar or vocabulary clue.
-11,Articles and Prepositions,2,Fill in the Blank,Complete with the article needed before a singular profession: Her brother is ___ engineer.,an,,Use an article before a singular countable profession.
-12,Articles and Prepositions,2,Complete the Sentence,Complete the sentence: The picnic depends ___ the weather.,on,,Learn the preposition that follows this verb.
-13,Articles and Prepositions,2,Fill in the Blank,Complete with the article used when mentioning a unique object: ___ moon looks bright tonight.,The,,There is one moon in this context.
-14,Articles and Prepositions,2,Fix the Mistake,Correct the error: She is studying at the university of Lyon.,the,,Use an article with this named institution.
-15,Articles and Prepositions,2,Complete the Sentence,Complete the sentence: He apologized ___ being late.,for,,Learn the preposition that follows this verb.
-16,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: This scarf was made ___ my grandmother.,by,,Name the person who did the action.
-17,Articles and Prepositions,2,Complete the Sentence,Complete with the article needed before a singular countable noun: We saw ___ owl in the tree.,an,,Choose the article that fits the opening sound.
-18,Articles and Prepositions,2,Fix the Mistake,Correct the error: I arrived to the station just before noon.,at,,Correct the preposition used with this specific place.
-19,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: Amir is good ___ solving puzzles.,at,,Use the preposition that introduces a skill.
-20,Articles and Prepositions,2,Complete the Sentence,Complete with the preposition used for a surface: The report is ___ the desk beside the window.,on,,The report rests on the surface.
-21,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: She adopted ___ puppy from the shelter.,a,,Choose the article that fits the opening sound.
-22,Articles and Prepositions,2,Complete the Sentence,Complete the sentence: These gloves belong ___ my sister.,to,,Learn the preposition that follows this verb.
-23,Articles and Prepositions,2,Fill in the Blank,"Complete the sentence: After entering the old town, we walked ___ its narrow streets.",through,,Use the preposition for entering a place.
-24,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: The parcel was sent ___ my cousin in Lyon.,by,,Match the auxiliary to the singular subject.
-25,Articles and Prepositions,2,Fill in the Blank,We had lunch ___ the balcony overlooking the garden.,on,,Try to focus on the grammar or vocabulary clue.
-26,Articles and Prepositions,2,Complete the Sentence,The children are afraid ___ the dark.,of,,Try to focus on the grammar or vocabulary clue.
-27,Articles and Prepositions,2,Fill in the Blank,She applied ___ a job at the museum.,for,,Try to focus on the grammar or vocabulary clue.
-28,Articles and Prepositions,2,Fill in the Blank,Complete with the article: We watched ___ eclipse through a telescope.,an,,Try to focus on the grammar or vocabulary clue.
-29,Articles and Prepositions,2,Complete the Sentence,We arrived ___ Paris late in the evening.,in,,Try to focus on the grammar or vocabulary clue.
-30,Articles and Prepositions,2,Fill in the Blank,The keys are ___ the drawer; you will find them inside.,in,inside,Try to focus on the grammar or vocabulary clue.
-31,Articles and Prepositions,2,Complete the Sentence,The meeting will take place ___ room 12.,in,,Try to focus on the grammar or vocabulary clue.
-32,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: Our flight arrives ___ midnight.,at,,Try to focus on the grammar or vocabulary clue.
-33,Articles and Prepositions,2,Complete the Sentence,We walked ___ the bridge to reach the island.,across,over,Try to focus on the grammar or vocabulary clue.
-34,Articles and Prepositions,2,Fix the Mistake,Correct the error: I am responsible of the schedule.,for,,Try to focus on the grammar or vocabulary clue.
-35,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: They succeeded ___ finding a solution.,in,,Try to focus on the grammar or vocabulary clue.
-36,Articles and Prepositions,2,Complete the Sentence,She is married ___ a French architect.,to,,Try to focus on the grammar or vocabulary clue.
-37,Articles and Prepositions,2,Fill in the Blank,A famous painting hangs ___ the entrance.,above,over,Try to focus on the grammar or vocabulary clue.
-38,Articles and Prepositions,2,Complete the Sentence,The train passed ___ a long tunnel.,through,,Try to focus on the grammar or vocabulary clue.
-39,Articles and Prepositions,2,Fill in the Blank,Complete the sentence: The seminar begins ___ Thursday afternoon.,on,,Try to focus on the grammar or vocabulary clue.
-40,Articles and Prepositions,2,Fix the Mistake,Correct the error: We discussed about the new plan.,discussed,,Try to focus on the grammar or vocabulary clue.
-41,Articles and Prepositions,2,Complete the Sentence,The gift is ___ my aunt; she sent it yesterday.,from,,Try to focus on the grammar or vocabulary clue.
-42,Articles and Prepositions,2,Fill in the Blank,Please arrive ___ the venue ten minutes early.,at,,Try to focus on the grammar or vocabulary clue.
+"﻿ID","Theme","Difficulty","Type","Question","Answer","AcceptableAnswers","Hint"
+"1","Articles and Prepositions","1","Fix the Mistake","She is doctor.","a","","Try to focus on the grammar or vocabulary clue."
+"2","Articles and Prepositions","1","Complete with the correct article or preposition","We arrived ___ the airport early.","at","","Try to focus on the grammar or vocabulary clue."
+"3","Articles and Prepositions","2","Complete with the correct article or preposition","He has been ___ university for two years.","at","","Try to focus on the grammar or vocabulary clue."
+"4","Articles and Prepositions","2","Fix the Mistake","I went to home after school.","home","","Try to focus on the grammar or vocabulary clue."
+"5","Articles and Prepositions","3","Make a Sentence","(last night / film / an interesting / We watched)","We watched an interesting film last night.","","Try to focus on the grammar or vocabulary clue."
+"6","Articles and Prepositions","3","Complete with the correct article or preposition","I'm interested ___ learning languages.","in","","Try to focus on the grammar or vocabulary clue."
+"7","Articles and Prepositions","4","Fix the Mistake","She works in hospital.","a","","Try to focus on the grammar or vocabulary clue."
+"8","Articles and Prepositions","4","Complete with the correct article or preposition","The book was written ___ a famous author.","by","","Try to focus on the grammar or vocabulary clue."
+"9","Articles and Prepositions","5","Complete with the correct article or preposition","The café is famous ___ its homemade bread.","for","","Try to focus on the grammar or vocabulary clue."
+"10","Articles and Prepositions","5","Open Speaking: Describe a place with prepositions","A place you have visited.","Student-generated response","","Try to focus on the grammar or vocabulary clue."
+"11","Articles and Prepositions","2","Complete with the correct article","Her brother is ___ engineer.","an","","Use an article before a singular countable profession."
+"12","Articles and Prepositions","2","Complete with the correct article or preposition","The picnic depends ___ the weather.","on","","Learn the preposition that follows this verb."
+"13","Articles and Prepositions","2","Complete with the correct article","___ moon looks bright tonight.","The","","There is one moon in this context."
+"14","Articles and Prepositions","2","Fix the Mistake","She is studying at the university of Lyon.","the","","Use an article with this named institution."
+"15","Articles and Prepositions","2","Complete with the correct article or preposition","He apologized ___ being late.","for","","Learn the preposition that follows this verb."
+"16","Articles and Prepositions","2","Complete with the correct article or preposition","This scarf was made ___ my grandmother.","by","","Name the person who did the action."
+"17","Articles and Prepositions","2","Complete with the correct article","We saw ___ owl in the tree.","an","","Choose the article that fits the opening sound."
+"18","Articles and Prepositions","2","Fix the Mistake","I arrived to the station just before noon.","at","","Correct the preposition used with this specific place."
+"19","Articles and Prepositions","2","Complete with the correct article or preposition","Amir is good ___ solving puzzles.","at","","Use the preposition that introduces a skill."
+"20","Articles and Prepositions","2","Complete with the correct article or preposition","The report is ___ the desk beside the window.","on","","The report rests on the surface."
+"21","Articles and Prepositions","2","Complete with the correct article or preposition","She adopted ___ puppy from the shelter.","a","","Choose the article that fits the opening sound."
+"22","Articles and Prepositions","2","Complete with the correct article or preposition","These gloves belong ___ my sister.","to","","Learn the preposition that follows this verb."
+"23","Articles and Prepositions","2","Complete with the correct article or preposition","After entering the old town, we walked ___ its narrow streets.","through","","Use the preposition for entering a place."
+"24","Articles and Prepositions","2","Complete with the correct article or preposition","The parcel was sent ___ my cousin in Lyon.","by","","Match the auxiliary to the singular subject."
+"25","Articles and Prepositions","2","Complete with the correct article or preposition","We had lunch ___ the balcony overlooking the garden.","on","","Try to focus on the grammar or vocabulary clue."
+"26","Articles and Prepositions","2","Complete with the correct article or preposition","The children are afraid ___ the dark.","of","","Try to focus on the grammar or vocabulary clue."
+"27","Articles and Prepositions","2","Complete with the correct article or preposition","She applied ___ a job at the museum.","for","","Try to focus on the grammar or vocabulary clue."
+"28","Articles and Prepositions","2","Complete with the correct article","We watched ___ eclipse through a telescope.","an","","Try to focus on the grammar or vocabulary clue."
+"29","Articles and Prepositions","2","Complete with the correct article or preposition","We arrived ___ Paris late in the evening.","in","","Try to focus on the grammar or vocabulary clue."
+"30","Articles and Prepositions","2","Complete with the correct article or preposition","The keys are ___ the drawer; you will find them inside.","in","inside","Try to focus on the grammar or vocabulary clue."
+"31","Articles and Prepositions","2","Complete with the correct article or preposition","The meeting will take place ___ room 12.","in","","Try to focus on the grammar or vocabulary clue."
+"32","Articles and Prepositions","2","Complete with the correct article or preposition","Our flight arrives ___ midnight.","at","","Try to focus on the grammar or vocabulary clue."
+"33","Articles and Prepositions","2","Complete with the correct article or preposition","We walked ___ the bridge to reach the island.","across","over","Try to focus on the grammar or vocabulary clue."
+"34","Articles and Prepositions","2","Fix the Mistake","I am responsible of the schedule.","for","","Try to focus on the grammar or vocabulary clue."
+"35","Articles and Prepositions","2","Complete with the correct article or preposition","They succeeded ___ finding a solution.","in","","Try to focus on the grammar or vocabulary clue."
+"36","Articles and Prepositions","2","Complete with the correct article or preposition","She is married ___ a French architect.","to","","Try to focus on the grammar or vocabulary clue."
+"37","Articles and Prepositions","2","Complete with the correct article or preposition","A famous painting hangs ___ the entrance.","above","over","Try to focus on the grammar or vocabulary clue."
+"38","Articles and Prepositions","2","Complete with the correct article or preposition","The train passed ___ a long tunnel.","through","","Try to focus on the grammar or vocabulary clue."
+"39","Articles and Prepositions","2","Complete with the correct article or preposition","The seminar begins ___ Thursday afternoon.","on","","Try to focus on the grammar or vocabulary clue."
+"40","Articles and Prepositions","2","Fix the Mistake","We discussed about the new plan.","discussed","","Try to focus on the grammar or vocabulary clue."
+"41","Articles and Prepositions","2","Complete with the correct article or preposition","The gift is ___ my aunt; she sent it yesterday.","from","","Try to focus on the grammar or vocabulary clue."
+"42","Articles and Prepositions","2","Complete with the correct article or preposition","Please arrive ___ the venue ten minutes early.","at","","Try to focus on the grammar or vocabulary clue."
