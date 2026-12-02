@@ -81,7 +81,7 @@ details.teacher-pack-panel summary{font-size:14px;font-weight:800;cursor:pointer
 <details class="panel teacher-pack-panel"><summary>Teacher: question packs</summary><div class="upload"><input type="file" id="csvfiles" accept=".csv,text/csv" multiple><button id="clearpacks">Clear packs</button><button id="exportpacks">Export loaded packs</button><div class="small">The latest CSV packs load from GitHub automatically. You can also load custom CSV files from this device.</div></div></details>
 </div></div></main>
 <script>
-const total=42, themes={soccer:{icon:"⚽",piece:"👟",special:"⭐"},cars:{icon:"🏎️",piece:"🛞",special:"🏁"},candy:{icon:"🍬",piece:"🍓",special:"🍬"},treasure:{icon:"🏴‍☠️",piece:"🧭",special:"🗝️"},travel:{icon:"🌍",piece:"🧳",special:"🌍"}};
+const total=42, themes={soccer:{icon:"⚽",piece:"⚽",special:"⭐"},cars:{icon:"🏎️",piece:"🛞",special:"🏁"},candy:{icon:"🍬",piece:"🍓",special:"🍬"},treasure:{icon:"🏴‍☠️",piece:"🧭",special:"🗝️"},travel:{icon:"🌍",piece:"🧳",special:"🌍"}};
 let pos=0,stars=0,allQuestions=[],loaded=[],selectedPack="",usedThemes=new Set(),usedQuestions=new Set(),gameQuestionIds=new Set(),current=null,started=Date.now(),elapsed=0,moveLock=false,firstRoll=true,turnStartPos=0,turnEndPos=0,awaitingTeacherDecision=false,lastAutoDecision=null,atFinishPending=false,atPrizePending=false,questCompleted=false,audioCtx=null;
 const board=document.getElementById("board"),piece=document.createElement("div");piece.className="piece";
 const prizeSpaces=[21],startOverSpaces=[17,34];let penaltySpaces=[],penaltyMoves={};
