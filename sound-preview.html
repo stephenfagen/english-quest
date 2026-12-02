@@ -17,7 +17,7 @@ button:focus-visible{outline:3px solid #ffd45c;outline-offset:3px}
 <body><main>
 <h1>English Quest sound previews</h1>
 <p>Choose Play to hear each proposed game sound. The game has not been changed.</p>
-<section><h2>Extra prize</h2><p>A short, bright trumpet fanfare.</p><button onclick="playPrize()">▶ Play prize sound</button></section>
+<section><h2>Extra prize</h2><p>A bold brass “ta-da!”: a short note followed by a bright held chord.</p><button onclick="playPrize()">▶ Play prize sound</button></section>
 <section><h2>Move back</h2><p>A short, low, descending buzzer.</p><button onclick="playPenalty()">▶ Play move-back sound</button></section>
 </main>
 <script>
@@ -39,6 +39,6 @@ function trumpetNote(freq,start,duration,volume=.12){
  o.connect(filter);filter.connect(g);g.connect(c.destination);h.connect(filter);filter.connect(hg);hg.connect(c.destination);
  o.start(now);h.start(now);o.stop(now+duration+.02);h.stop(now+duration+.02)
 }
-function playPrize(){[[392,.0,.22],[523.25,.18,.22],[659.25,.36,.25],[783.99,.58,.28],[1046.5,.82,.62]].forEach(([f,s,d])=>trumpetNote(f,s,d,.13))}
+function playPrize(){trumpetNote(392,0,.2,.13);[[523.25,.25],[659.25,.25],[783.99,.25]].forEach(([f,s])=>trumpetNote(f,s,.72,.12))}
 function playPenalty(){tone(220,0,.68,"sawtooth",.08,115);tone(164.81,.12,.58,"triangle",.09,82)}
 </script></body></html>
